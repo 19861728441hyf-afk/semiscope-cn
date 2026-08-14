@@ -1,0 +1,14 @@
+SemiScope CN — third-party and data notice
+
+1. The application code in this repository is released under the MIT License.
+2. Public filings, government notices, company documents and other source
+   materials retain their original copyrights and terms. They are not
+   relicensed by this repository.
+3. Raw evidence, the local SQLite database, generated research snapshots and
+   reports are stored outside the repository by default and must not be
+   published without a separate rights and confidentiality review.
+4. The product may link to Shanghai Stock Exchange, CNINFO, government,
+   company and other public websites. Those organizations do not sponsor or
+   endorse SemiScope CN.
+5. SemiScope CN is a research-quality-control tool. Its output is not an
+   investment recommendation and does not promise prediction of share prices.
