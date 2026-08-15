@@ -72,7 +72,7 @@ const pageCopy: Record<NavKey, { title: string; sub: string; eyebrow: string }> 
     radar: {
       eyebrow: "Signal Intelligence",
       title: "半导体机会雷达",
-      sub: "不追逐热词，只记录证据发生了什么变化，以及变化是否足以推动研究升级。",
+      sub: "围绕证据变化安排观察、核查和深度研究。",
     },
     dossier: {
       eyebrow: "Evidence Dossier",
@@ -82,22 +82,22 @@ const pageCopy: Record<NavKey, { title: string; sub: string; eyebrow: string }> 
     blind: {
       eyebrow: "As-of Replay",
       title: "长鑫与晋华历史盲测",
-      sub: "严格按照公众可知日期回放，禁止用后来的成功或失败解释当时的判断。",
+      sub: "按公众可知日期回放，重建每个截止日的研究视野。",
     },
     review: {
       eyebrow: "Human Gate",
       title: "关键结论复核箱",
-      sub: "AI只提交争议与证据，你对关键阶段升级保留最终确认权。",
+      sub: "系统提交争议与证据，关键阶段升级由人工确认。",
     },
     ops: {
       eyebrow: "Operations",
       title: "数据与成本运行中心",
-      sub: "采集、解析、模型调用和费用均可查询；余额不足不会破坏已有数据。",
+      sub: "集中查看采集、解析、模型调用、费用和任务恢复状态。",
     },
     report: {
       eyebrow: "Research Archive",
       title: "可携带的研究档案",
-      sub: "导出的是证据包，不是没有出处的长篇结论。",
+      sub: "导出包含截止日、来源、阶段判断和下一验证动作的证据包。",
     },
   };
 
@@ -391,7 +391,7 @@ export function SemiScopeWorkbench() {
               {apiOnline ? "本地证据服务在线" : "预览数据模式"}
             </div>
             <p>
-              AI默认关闭。旧Key不会被读取；完成轮换后再由你手动启用。
+              AI 默认关闭。完成密钥轮换后，可手动启用模型审计。
             </p>
           </div>
         </aside>
@@ -469,7 +469,7 @@ export function SemiScopeWorkbench() {
                       <div>
                         <h3 className="panel-title">机会与反例队列</h3>
                         <div className="panel-kicker">
-                          排序依据是研究状态，不是投资评分
+                          队列按研究状态排列
                         </div>
                       </div>
                       <Tag color="cyan">本周 3 个对象</Tag>
@@ -568,17 +568,17 @@ export function SemiScopeWorkbench() {
                       <div>
                         <h3 className="panel-title">发布门禁摘要</h3>
                         <div className="panel-kicker">
-                          模型意见不能绕过确定性规则
+                          确定性规则负责发布门禁
                         </div>
                       </div>
                       <SafetyCertificateOutlined />
                     </div>
                     <div className="rule-list">
                       {[
-                        "没有原文定位的关键结论禁止发布。",
-                        "送样、验证、小批量与量产不得混用。",
-                        "截止日之后的材料自动隔离为结果标签。",
-                        "政府投资和厂房建设不能证明商业成功。",
+                        "关键结论必须附原文定位。",
+                        "送样、验证、小批量与量产分别记录。",
+                        "截止日之后的材料进入结果标签区。",
+                        "商业成功需要技术、客户、交付和收入证据共同支持。",
                       ].map((rule, index) => (
                         <div className="rule-item" key={rule}>
                           <span className="rule-index">0{index + 1}</span>
@@ -722,7 +722,7 @@ export function SemiScopeWorkbench() {
                         <td>建设投入</td>
                         <td>存在建设与产线推进信号</td>
                         <td>重点项目、370亿元规划、厂房封顶</td>
-                        <td>两者都强，不能据此区分最终结果</td>
+                        <td>两者建设信号接近，最终结果仍需后续证据区分</td>
                       </tr>
                       <tr>
                         <td>技术推进</td>
@@ -773,7 +773,7 @@ export function SemiScopeWorkbench() {
                   </div>
                   <div className="rule-list">
                     {[
-                      "结果标签永远不能回流到早期证据。",
+                      "结果标签保留在核验区。",
                       "失败样本与成功样本使用同一套规则。",
                       "阶段撤回必须保留原判断与触发反证。",
                       "回测评价事件判断，不用股价证明一切。",
@@ -877,7 +877,7 @@ export function SemiScopeWorkbench() {
                     <div>
                       <h3 className="panel-title">来源运行状态</h3>
                       <div className="panel-kicker">
-                        空结果和采集失败不会被记录为“没有事件”
+                        空结果和采集失败进入重试与人工补录队列
                       </div>
                     </div>
                     <DatabaseOutlined />
@@ -994,7 +994,7 @@ export function SemiScopeWorkbench() {
                       <strong>当前状态：</strong>
                       {radar.cost.ai_enabled
                         ? "新Key已配置，模型调用受成本门禁控制。"
-                        : "AI关闭。先运行本地证据管线，不会读取聊天中暴露过的旧Key。"}
+                        : "AI 已关闭。本地证据管线可以继续运行；完成密钥轮换后再启用模型。"}
                     </div>
                   </div>
                 </section>
@@ -1009,7 +1009,7 @@ export function SemiScopeWorkbench() {
                   </div>
                   <h3>半导体产业证据雷达 · 首轮研究档案</h3>
                   <p>
-                    报告保留研究截止日、原始来源、阶段判断、支持证据、反证、人工决定和下一验证动作。它不会把不确定内容包装成确定答案。
+                    报告保留研究截止日、原始来源、阶段判断、支持证据、反证、人工决定和下一验证动作。
                   </p>
                   <Button
                     type="primary"

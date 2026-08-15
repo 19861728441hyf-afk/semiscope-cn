@@ -971,3 +971,446 @@ select {
     flex-direction: column;
   }
 }
+
+/* Editorial intelligence desk — 2026 visual system */
+
+:root {
+  --ink: #111a20;
+  --muted: #68747a;
+  --line: #d8ddde;
+  --paper: #f6f7f4;
+  --panel: #ffffff;
+  --navy: #102531;
+  --navy-2: #0b1c25;
+  --teal: #167b73;
+  --lime: #c7ed55;
+  --amber: #bb7424;
+  --red: #b63c3c;
+  --shadow: none;
+}
+
+html,
+body {
+  background: var(--paper);
+  font-family: "Source Han Sans SC", "Microsoft YaHei UI", "PingFang SC", sans-serif;
+}
+
+.app-shell {
+  grid-template-columns: 220px minmax(0, 1fr);
+  background: var(--paper);
+}
+
+.side-rail {
+  padding: 24px 16px 18px;
+  background: var(--navy-2);
+  border-right: 0;
+}
+
+.side-rail::after {
+  display: none;
+}
+
+.brand {
+  margin: 0 5px 38px;
+  gap: 11px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(199, 237, 85, 0.72);
+  border-radius: 0;
+  background: transparent;
+  color: var(--lime);
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.brand-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
+.brand-sub,
+.rail-section-label {
+  letter-spacing: 0.13em;
+}
+
+.nav-button {
+  min-height: 42px;
+  margin: 1px 0;
+  padding: 10px 11px;
+  border-radius: 0;
+  color: rgba(239, 246, 244, 0.62);
+}
+
+.nav-button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.nav-button.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.065);
+  box-shadow: inset 3px 0 var(--lime);
+}
+
+.rail-status {
+  left: 16px;
+  right: 16px;
+  bottom: 18px;
+  padding: 13px 11px;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 0;
+  background: transparent;
+}
+
+.status-dot {
+  box-shadow: none;
+}
+
+.workspace {
+  padding: 0 36px 56px;
+}
+
+.topbar,
+.content {
+  width: min(1180px, 100%);
+  margin-inline: auto;
+}
+
+.topbar {
+  min-height: 82px;
+  border-bottom-color: #cbd1d2;
+}
+
+.topbar h1 {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 21px;
+  font-weight: 760;
+}
+
+.topbar p,
+.last-update {
+  color: #748086;
+}
+
+.content {
+  padding-top: 34px;
+}
+
+.section-heading {
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  color: #0d736c;
+  font-size: 10px;
+  letter-spacing: 0.17em;
+}
+
+.section-heading h2 {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 31px;
+  font-weight: 730;
+  letter-spacing: -0.025em;
+}
+
+.section-heading p {
+  max-width: 700px;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.offline-banner {
+  margin: 0 0 30px;
+  padding: 10px 0 10px 13px;
+  border: 0;
+  border-left: 3px solid var(--amber);
+  border-radius: 0;
+  background: transparent;
+}
+
+.metric-grid {
+  gap: 0;
+  margin-bottom: 28px;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.metric-card {
+  min-height: 138px;
+  padding: 21px 20px 18px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.metric-card:last-child {
+  border-right: 0;
+}
+
+.metric-card::after {
+  display: none;
+}
+
+.metric-label {
+  color: #5e696e;
+  font-size: 11px;
+}
+
+.metric-value {
+  margin-top: 10px;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+}
+
+.metric-note {
+  margin-top: 7px;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.dashboard-grid,
+.dossier-grid,
+.blind-grid,
+.ops-grid {
+  gap: 18px;
+}
+
+.panel,
+.budget-card {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.panel-header {
+  min-height: 64px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.panel-title {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 17px;
+  font-weight: 720;
+}
+
+.panel-kicker {
+  color: #778186;
+  font-size: 10px;
+}
+
+.opportunity-row,
+.feed-item,
+.source-row,
+.timeline-item,
+.dimension-row,
+.rule-item {
+  border-radius: 0;
+}
+
+.opportunity-row {
+  padding-block: 17px;
+}
+
+.entity-name,
+.feed-title,
+.review-claim {
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+}
+
+.state-chip,
+.role-badge,
+.queue-label,
+.evidence-pill,
+.ant-tag {
+  border-radius: 2px !important;
+}
+
+.tabs-row {
+  border-bottom: 1px solid var(--line);
+}
+
+.entity-tab {
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: transparent;
+}
+
+.entity-tab.active {
+  border-bottom-color: var(--teal);
+  background: transparent;
+}
+
+.review-card {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.report-hero {
+  border-radius: 0;
+  background: var(--navy-2);
+}
+
+.report-fact,
+.evidence-meta-item,
+.evidence-quote {
+  border-radius: 0;
+}
+
+.ant-btn {
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+.ant-btn-primary {
+  background: var(--teal) !important;
+}
+
+@media (max-width: 1100px) and (min-width: 821px) {
+  .app-shell {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+
+  .side-rail {
+    padding-inline: 10px;
+  }
+
+  .workspace {
+    padding-inline: 26px;
+  }
+}
+
+@media (max-width: 820px) {
+  .app-shell {
+    display: block;
+    padding-bottom: 70px;
+  }
+
+  .side-rail {
+    position: fixed;
+    z-index: 100;
+    inset: auto 0 0;
+    width: 100%;
+    height: 68px;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 0;
+    padding: 0;
+    overflow: visible;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.98);
+    border-top: 1px solid #cfd4d5;
+  }
+
+  .brand,
+  .rail-section-label,
+  .rail-status {
+    display: none;
+  }
+
+  .nav-button {
+    width: 100%;
+    min-width: 0;
+    height: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    margin: 0;
+    padding: 6px 2px;
+    color: #687379;
+    font-size: 16px;
+  }
+
+  .nav-button span {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    color: inherit;
+    font-size: 9px;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .nav-button:hover,
+  .nav-button.active {
+    color: #0e716a;
+    background: transparent;
+    box-shadow: inset 0 3px var(--teal);
+  }
+
+  .workspace {
+    padding: 0 18px 36px;
+  }
+
+  .topbar {
+    min-height: 70px;
+    align-items: center;
+    padding: 12px 0;
+  }
+
+  .topbar p,
+  .last-update,
+  .top-actions .ant-btn-default {
+    display: none;
+  }
+
+  .topbar h1 {
+    font-size: 17px;
+  }
+
+  .content {
+    padding-top: 24px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric-card:nth-child(2) {
+    border-right: 0;
+  }
+
+  .metric-card:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 520px) {
+  .workspace {
+    padding-inline: 15px;
+  }
+
+  .top-actions .ant-btn-primary span:not(.ant-btn-icon) {
+    display: none;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .metric-card {
+    min-height: 126px;
+    padding: 17px 14px;
+  }
+
+  .metric-value {
+    font-size: 30px;
+  }
+}
